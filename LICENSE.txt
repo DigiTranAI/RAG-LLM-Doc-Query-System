@@ -1,0 +1,8 @@
+Proprietary License – Demonstration Only
+
+Copyright (c) 2025 Uzair Khan. All rights reserved.
+
+This repository is for demonstration purposes only. The full source code is proprietary and confidential.  
+Distribution, copying, modification, or use of this code without explicit written permission or an NDA (Non-Disclosure Agreement) is strictly prohibited.
+
+For access to the full source code under NDA, please contact the repository owner.
